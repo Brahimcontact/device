@@ -1,0 +1,34 @@
+{
+  "ads": {
+    "enabled": true,
+    "app_open": { "enabled": true },
+    "interstitial": { "enabled": true, "after_actions": 5, "min_interval_seconds": 90 },
+    "native": { "enabled": true },
+    "rewarded": { "enabled": true },
+    "banner": { "enabled": false },
+    "admob_ids": {
+      "app_id": "ca-app-pub-3940256099942544~3347511713",
+      "app_open": "ca-app-pub-3940256099942544/9257395921",
+      "interstitial": "ca-app-pub-3940256099942544/1033173712",
+      "native": "ca-app-pub-3940256099942544/2247696110",
+      "rewarded": "ca-app-pub-3940256099942544/5224354917",
+      "banner": "ca-app-pub-3940256099942544/6300978111"
+    }
+  },
+  "rate_us": { "min_actions": 3, "min_days_since_install": 2, "cooldown_days": 30 },
+  "links": {
+    "terms": "https://example.com/roomcheck/terms",
+    "privacy": "https://example.com/roomcheck/privacy",
+    "support": "https://example.com/roomcheck/support",
+    "more_apps": "https://play.google.com/store/apps/developer?id=YOUR_DEVELOPER_NAME",
+    "share_url": "https://play.google.com/store/apps/details?id=com.devicesdetector.roomcheck"
+  },
+  "features": {
+    "rewarded_unlocks": {
+      "pdf_report": true,
+      "extra_history": true,
+      "deep_scan_report": true,
+      "premium_theme": true
+    }
+  }
+}
