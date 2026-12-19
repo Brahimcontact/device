@@ -2,10 +2,10 @@
   "ads": {
     "enabled": true,
     "app_open": { "enabled": true },
-    "interstitial": { "enabled": true, "after_actions": 5, "min_interval_seconds": 90 },
+    "interstitial": { "enabled": true, "after_actions": 1, "min_interval_seconds": 90 },
     "native": { "enabled": true },
     "rewarded": { "enabled": true },
-    "banner": { "enabled": false },
+    "banner": { "enabled": true },
     "admob_ids": {
       "app_id": "ca-app-pub-3940256099942544~3347511713",
       "app_open": "ca-app-pub-3940256099942544/9257395921",
@@ -31,4 +31,3 @@
       "premium_theme": true
     }
   }
-}
