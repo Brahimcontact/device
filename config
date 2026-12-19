@@ -2,7 +2,7 @@
   "ads": {
     "enabled": true,
     "app_open": { "enabled": true },
-    "interstitial": { "enabled": true, "after_actions": 1, "min_interval_seconds": 90 },
+    "interstitial": { "enabled": true, "after_actions": 1, "min_interval_seconds": 60 },
     "native": { "enabled": true },
     "rewarded": { "enabled": true },
     "banner": { "enabled": true },
