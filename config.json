@@ -1,8 +1,8 @@
 {
   "ads": {
     "enabled": true,
-    "app_open": { "enabled": true },
-    "interstitial": { "enabled": true, "after_actions": 1, "min_interval_seconds": 60 },
+    "app_open": { "enabled": true, "min_background_seconds": 5, "cooldown_seconds": 60 },
+    "interstitial": { "enabled": true, "after_actions": 5, "min_interval_seconds": 60 },
     "native": { "enabled": true },
     "rewarded": { "enabled": true },
     "banner": { "enabled": true },
@@ -15,7 +15,7 @@
       "banner": "ca-app-pub-3940256099942544/6300978111"
     }
   },
-  "rate_us": { "min_actions": 3, "min_days_since_install": 2, "cooldown_days": 30 },
+  "rate_us": { "min_actions": 3, "min_days_since_install": 2, "cooldown_days": 30, "max_per_year": 3 },
   "links": {
     "terms": "https://example.com/roomcheck/terms",
     "privacy": "https://example.com/roomcheck/privacy",
@@ -28,7 +28,8 @@
       "pdf_report": true,
       "extra_history": true,
       "deep_scan_report": true,
-      "extra_theme": true
+      "extra_theme": true,
       "full_data_export": true
     }
   }
+}
