@@ -28,6 +28,7 @@
       "pdf_report": true,
       "extra_history": true,
       "deep_scan_report": true,
-      "premium_theme": true
+      "extra_theme": true
+      "full_data_export": true
     }
   }
