@@ -24,12 +24,22 @@
     "share_url": "https://play.google.com/store/apps/details?id=com.devicesdetector.roomcheck"
   },
   "features": {
-    "rewarded_unlocks": {
-      "pdf_report": true,
-      "extra_history": true,
-      "deep_scan_report": true,
-      "extra_theme": true,
-      "full_data_export": true
+  "rewarded_unlocks": {
+    "wifi_scan": true,
+    "deep_scan": true,
+    "pdf_report": true,
+    "extra_history": true,
+    "deep_scan_report": true,
+    "extra_theme": true,
+    "full_data_export": true,
+    "unlock_hours": {
+      "extra_history": 24,
+      "deep_scan_report": 24,
+      "extra_theme": 24
+    },
+    "unlock_minutes": {
+      "scan_tools": 60
     }
   }
+}
 }
