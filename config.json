@@ -17,10 +17,10 @@
   },
   "rate_us": { "min_actions": 3, "min_days_since_install": 2, "cooldown_days": 30, "max_per_year": 3 },
   "links": {
-    "terms": "https://example.com/roomcheck/terms",
-    "privacy": "https://example.com/roomcheck/privacy",
-    "support": "https://example.com/roomcheck/support",
-    "more_apps": "https://play.google.com/store/apps/developer?id=YOUR_DEVELOPER_NAME",
+    "terms": "https://amineappss.blogspot.com/p/terms-of-service.html",
+    "privacy": "https://amineappss.blogspot.com/p/spyscan-hidden-camera-finder-privacy.html",
+    "support": "https://amineappss.blogspot.com/p/contact-us.html",
+    "more_apps": "https://play.google.com/store/apps/developer?id=7577165439232992817",
     "share_url": "https://play.google.com/store/apps/details?id=com.devicesdetector.roomcheck"
   },
   "features": {
