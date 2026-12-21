@@ -1,7 +1,7 @@
 {
   "ads": {
     "enabled": true,
-    "app_open": { "enabled": true, "min_background_seconds": 5, "cooldown_seconds": 60 },
+    "app_open": { "enabled": true, "min_background_seconds": 5, "cooldown_seconds": 10 },
     "interstitial": { "enabled": true, "after_actions": 5, "min_interval_seconds": 60 },
     "native": { "enabled": true },
     "rewarded": { "enabled": true },
